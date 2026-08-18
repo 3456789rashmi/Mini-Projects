@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+	--bg: #faf7f0;
+	--surface: #fffdf8;
+	--surface-strong: #f1ebe1;
+	--text: #14121f;
+	--muted: #5d576b;
+	--border: #ded6c8;
+	--accent: #e8a33d;
+	--secondary: #6b5ce7;
+}
+
+.dark {
+	--bg: #14121f;
+	--surface: #1c192b;
+	--surface-strong: #242036;
+	--text: #faf7f0;
+	--muted: #b8b0c9;
+	--border: #35304c;
+	--accent: #e8a33d;
+	--secondary: #9387ff;
+}
+
+html,
+body,
+#root {
+	min-height: 100%;
+}
+
+body {
+	font-family: 'Plus Jakarta Sans', sans-serif;
+	background: var(--bg);
+	color: var(--text);
+}
+
+h1,
+h2,
+h3 {
+	font-family: 'Fraunces', serif;
+}
